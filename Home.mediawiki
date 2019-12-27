@@ -1,3 +1,0 @@
-This page is a directory of all bylaws for the ExtensiCore project.
-[[Part 1. Structure.]]
-[[Part 2. Licensing.]]
