@@ -1,1 +1,1 @@
-[[Back to directory|Part 0. Directory]]
+[[Back to directory|Bylaw 0. Directory]]
